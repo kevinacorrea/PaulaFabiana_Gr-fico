@@ -1,0 +1,72 @@
+<!DOCTYPE html>
+<html lang="pt-br">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <title>Cadastro de Alunos</title>
+
+    <link rel="stylesheet" href="style.css">
+
+    <!-- Chart.js -->
+    <script src="https://cdn.jsdelivr.net/npm/chart.js"></script>
+
+    <!-- Plugin para mostrar valores nas barras -->
+    <script src="https://cdn.jsdelivr.net/npm/chartjs-plugin-datalabels"></script>
+
+    <script src="script.js" defer></script>
+</head>
+
+<body>
+
+    <div class="container">
+
+        <h1>Cadastro de Alunos</h1>
+
+        <form id="formAluno">
+
+            <input type="text" id="nome" placeholder="Nome do aluno" required>
+
+            <input type="number" id="nota1" placeholder="Nota 1" required>
+
+            <input type="number" id="nota2" placeholder="Nota 2" required>
+
+            <input type="number" id="nota3" placeholder="Nota 3" required>
+
+            <input type="number" id="nota4" placeholder="Nota 4" required>
+
+            <button type="submit">
+                Cadastrar / Atualizar
+            </button>
+
+        </form>
+
+        <table>
+
+            <thead>
+                <tr>
+                    <th>Aluno</th>
+                    <th>Nota 1</th>
+                    <th>Nota 2</th>
+                    <th>Nota 3</th>
+                    <th>Nota 4</th>
+                    <th>Média</th>
+                    <th>Situação</th>
+                    <th>Ações</th>
+                </tr>
+            </thead>
+
+            <tbody id="tabelaAlunos"></tbody>
+
+        </table>
+
+        <div class="grafico-container">
+            <canvas id="grafico"></canvas>
+        </div>
+
+    </div>
+
+</body>
+
+</html>

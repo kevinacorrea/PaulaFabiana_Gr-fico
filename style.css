@@ -1,0 +1,66 @@
+/* Estilo geral da página */
+body {
+    font-family: Arial;
+    margin: 20px;
+    background: #f4f4f4;
+}
+
+/* Título */
+h1 {
+    text-align: center;
+}
+
+/* Formulário */
+form {
+    background: white;
+    padding: 20px;
+    border-radius: 10px;
+    width: 300px;
+    margin: auto;
+    box-shadow: 0 0 10px rgba(0, 0, 0, 0.8);
+}
+
+/* Campos */
+input {
+    width: 90%;
+    padding: 10px;
+    margin-top: 10px;
+}
+
+/* Botão */
+button {
+    width: 100%;
+    padding: 10px;
+    margin-top: 15px;
+    background: #007bff;
+    color: white;
+    border: none;
+    cursor: pointer;
+}
+
+/* Tabela */
+table {
+    width: 90%;
+    margin: 30px auto;
+    border-collapse: collapse;
+    background: white;
+}
+
+/* Células */
+th,
+td {
+    border: 1px solid #ccc;
+    padding: 10px;
+    text-align: center;
+}
+
+/* Gráfico */
+canvas {
+    width: 80% !important;
+    max-width: 800px;
+    margin: 30px auto;
+    display: block;
+    background: white;
+    padding: 20px;
+    border-radius: 10px;
+}
